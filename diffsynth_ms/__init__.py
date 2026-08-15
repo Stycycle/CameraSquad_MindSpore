@@ -1,0 +1,1 @@
+"""CameraSquad MindSpore runtime package."""

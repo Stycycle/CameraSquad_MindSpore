@@ -1,0 +1,38 @@
+{
+  "job_index": 0,
+  "data_id": 100000,
+  "spatialvid_input_video": "/home/xuzhufeng/m2v_intern/public_datasets/SpatialVID/videos/group_0075/002fc158-a73c-513e-9460-020ce922718b.mp4",
+  "recammaster_metadata_video": "/home/xuzhufeng/ytech_milm_disk2/xuzhufeng/recammaster/MultiCamVideo-Dataset/train/f24_aperture5/scene1657/videos/cam08.mp4",
+  "recammaster_camera_json": "/home/xuzhufeng/ytech_milm_disk2/xuzhufeng/recammaster/MultiCamVideo-Dataset/train/f24_aperture5/scene1657/cameras/camera_extrinsics.json",
+  "output_dir": "/home/xuzhufeng/ytech_milm_intern/xuzhufeng/DiffSynth-Studio/outputs_ca_recammaster_camera_compat_more/recam_000_data100000_002fc158",
+  "seed": 200,
+  "status": "done",
+  "gpu": 0,
+  "started_at": "2026-08-14 14:52:00",
+  "metadata_path": "/home/xuzhufeng/ytech_milm_intern/xuzhufeng/scripts/metadata0.csv",
+  "dataset_class": "SuperCamDataset",
+  "camera_source": "ReCamMaster camera_extrinsics.json only",
+  "compat_attention": true,
+  "num_inference_steps": 20,
+  "selected_cameras": [
+    4,
+    1,
+    2,
+    5,
+    3,
+    8,
+    6
+  ],
+  "input_cam": 4,
+  "target_cams": [
+    1,
+    2,
+    5,
+    3,
+    8,
+    6
+  ],
+  "prompt": "A dynamic and clear scene.",
+  "selected_num_views": 6,
+  "finished_at": "2026-08-14 15:00:10"
+}

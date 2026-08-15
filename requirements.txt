@@ -1,0 +1,15 @@
+mindspore
+numpy>=1.23.5,<2
+Pillow
+imageio
+imageio[ffmpeg]
+safetensors
+transformers
+sentencepiece
+protobuf
+modelscope
+huggingface-hub
+ftfy
+regex
+tqdm
+typing-extensions
